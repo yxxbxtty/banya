@@ -54,6 +54,20 @@ body[data-view]:not([data-view=""]) .backbar{display:block}
 .todisco{display:inline-flex;align-items:center;gap:10px;margin-top:12px;padding:8px 16px 8px 8px;min-height:52px;border-radius:999px;background:#5865f2e6;border:1px solid #ffffff59;color:#fff;text-decoration:none;box-shadow:0 4px 14px #2a2d8f4d,inset 0 1px 0 #ffffff4d;transition:transform .18s ease,box-shadow .18s ease;-webkit-tap-highlight-color:transparent}
 .todisco{display:flex!important;width:fit-content;margin:12px auto 0!important;min-height:46px!important;padding:6px 16px 6px 6px!important}
 .todisco img{width:32px!important;height:32px!important}
+.quick{display:flex;justify-content:center;align-items:center;flex-wrap:nowrap;gap:8px;margin-top:12px}
+.quick a{flex:0 1 auto;white-space:nowrap}
+.quick .todisco{margin:0!important}
+.tokakao{display:flex;align-items:center;gap:6px;min-height:46px;padding:6px 14px 6px 12px;border-radius:999px;background:#fee500;border:1px solid #ffffff80;color:#3c1e1e;text-decoration:none;box-shadow:0 4px 14px #7a6a004d,inset 0 1px 0 #ffffff99;transition:transform .18s ease,box-shadow .18s ease;-webkit-tap-highlight-color:transparent}
+.tokakao .bub{width:22px;height:22px}
+.tokakao b{font-size:15px}
+.tokakao .arr{width:16px;height:16px;transition:transform .18s ease}
+.tokakao:hover,.tokakao:focus-visible{transform:translateY(-2px);box-shadow:0 8px 20px #7a6a0066,inset 0 1px 0 #ffffff99;outline:none}
+.tokakao:hover .arr{transform:translateX(3px)}
+.tokakao:active{transform:scale(.97)}
+.tokakao{background:linear-gradient(180deg,#ffffffe6,#ece6ffd9)!important;border:1px solid #ffffff!important;color:#2a2163!important;box-shadow:0 4px 14px #4a3bb833,inset 0 1px 0 #fff,0 0 0 3px #ffffff40!important;padding:6px 14px 6px 6px!important}
+.tokakao .bub{width:32px!important;height:32px!important;padding:6px;border-radius:50%;background:linear-gradient(135deg,#fff3c4,#e9c46a);box-shadow:inset 0 1px 0 #fff}
+.tokakao .bub path{fill:#5a4410}
+.tokakao:hover,.tokakao:focus-visible{box-shadow:0 8px 20px #4a3bb84d,inset 0 1px 0 #fff,0 0 0 3px #f4d98a66!important}
 .hero{min-height:calc(100svh - 60px)!important}
 .hero .wrap{padding-block:clamp(14px,3.5vh,40px) 18px!important}
 .hero h1.lg .lgimg{width:min(560px,78vw)!important}
@@ -146,7 +160,7 @@ nav a:hover,nav a:focus-visible{background:#ffffff22;outline:none}
 <a href="#war"><b>길드전 진행</b><span>일정 · 인증 · 보상</span></a>
 <a class="off" href="#sungsu"><b>성수</b><span>오픈 예정</span></a>
 </div>
-<a class="todisco" href="#war"><img src="dc-icon.jpg" alt="" width="240" height="240"><span><b>디스코드 바로가기</b></span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<div class="quick"><a class="todisco" href="#war"><img src="dc-icon.jpg" alt="" width="240" height="240"><span><b>디스코드</b></span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="tokakao" href="https://open.kakao.com/o/spDcm0Ni" target="_blank" rel="noopener"><svg class="bub" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4C7 4 3 7.1 3 11c0 2.5 1.7 4.7 4.2 5.9L6.4 20l3.6-2.3c.6.1 1.3.2 2 .2 5 0 9-3.1 9-7s-4-6.9-9-6.9z" fill="#3c1e1e"/></svg><b>가입 문의</b><svg class="arr" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
 <button type="button" class="tostaff" id="tostaff">운영진 소개<svg viewBox="0 0 34 20" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="filter:drop-shadow(0 0 4px #2a2163)"><path d="M4 5l13 11L30 5"/></svg></button>
 </div></header>
 
@@ -321,7 +335,7 @@ body[data-view=""] footer b{color:#2a2163}
 <div class="subs">
 <figure><div class="sfig"><svg class="mc" viewBox="-100 -100 200 200" aria-hidden="true"><g class="spin" fill="none" stroke="#fff"><circle r="96" stroke-width="2.4"/><circle r="84" stroke-width="1.6" stroke-dasharray="2 6"/><circle r="56" stroke-width="1.6"/><path d="M0-89L77 44.5H-77ZM0 89L-77-44.5H77Z" stroke-width="1.6"/></g></svg><img class="schar" src="s1.webp?v=3" alt="부길드마스터 경성 캐릭터" width="538" height="600" loading="lazy"></div><div class="plate sm"><span class="pl a"></span><span class="pl b"></span><span class="pl c"></span><span class="pl d"></span><span class="gem l"></span><span class="gem r"></span><img class="snm" src="s1-name.webp" alt="경성#001" width="900" height="261" loading="lazy"></div></figure>
 <figure><div class="sfig"><svg class="mc" viewBox="-100 -100 200 200" aria-hidden="true"><g class="spin" fill="none" stroke="#fff"><circle r="96" stroke-width="2.4"/><circle r="84" stroke-width="1.6" stroke-dasharray="2 6"/><circle r="56" stroke-width="1.6"/><path d="M0-89L77 44.5H-77ZM0 89L-77-44.5H77Z" stroke-width="1.6"/></g></svg><img class="schar" src="s2.webp?v=4" alt="부길드마스터 방숭이 캐릭터" width="350" height="600" loading="lazy"></div><div class="plate sm"><span class="pl a"></span><span class="pl b"></span><span class="pl c"></span><span class="pl d"></span><span class="gem l"></span><span class="gem r"></span><img class="snm" src="s2-name.webp" alt="방숭이#001" width="900" height="255" loading="lazy"></div></figure>
-<figure><div class="sfig"><svg class="mc" viewBox="-100 -100 200 200" aria-hidden="true"><g class="spin" fill="none" stroke="#fff"><circle r="96" stroke-width="2.4"/><circle r="84" stroke-width="1.6" stroke-dasharray="2 6"/><circle r="56" stroke-width="1.6"/><path d="M0-89L77 44.5H-77ZM0 89L-77-44.5H77Z" stroke-width="1.6"/></g></svg><img class="schar" src="s3.webp?v=3" alt="부길드마스터 러빗 캐릭터" width="540" height="600" loading="lazy"></div><div class="plate sm"><span class="pl a"></span><span class="pl b"></span><span class="pl c"></span><span class="pl d"></span><span class="gem l"></span><span class="gem r"></span><img class="snm" src="s3-name.webp?v=2" alt="러빗#001" width="900" height="277" loading="lazy"></div></figure>
+<figure><div class="sfig"><svg class="mc" viewBox="-100 -100 200 200" aria-hidden="true"><g class="spin" fill="none" stroke="#fff"><circle r="96" stroke-width="2.4"/><circle r="84" stroke-width="1.6" stroke-dasharray="2 6"/><circle r="56" stroke-width="1.6"/><path d="M0-89L77 44.5H-77ZM0 89L-77-44.5H77Z" stroke-width="1.6"/></g></svg><img class="schar" src="s3.webp?v=3" alt="부길드마스터 사랑 캐릭터" width="540" height="600" loading="lazy"></div><div class="plate sm"><span class="pl a"></span><span class="pl b"></span><span class="pl c"></span><span class="pl d"></span><span class="gem l"></span><span class="gem r"></span><img class="snm" src="s3-name.webp?v=3" alt="사랑#080" width="900" height="273" loading="lazy"></div></figure>
 </div>
 </div>
 </div></section>
